@@ -1,0 +1,31 @@
+{
+  "total_rows_checked": 10,
+  "total_issues_found": 5,
+  "issues": [
+    {
+      "subject": "S003",
+      "type": "duplicate_subject",
+      "detail": "subject S003 appears more than once"
+    },
+    {
+      "subject": "S004",
+      "type": "out_of_range",
+      "detail": "systolic_bp = 185 (normal range 90-140)"
+    },
+    {
+      "subject": "S004",
+      "type": "out_of_range",
+      "detail": "diastolic_bp = 110 (normal range 60-90)"
+    },
+    {
+      "subject": "S004",
+      "type": "out_of_range",
+      "detail": "lab_glucose = 150 (normal range 70-140)"
+    },
+    {
+      "subject": "S005",
+      "type": "missing_value",
+      "detail": "lab_glucose is empty"
+    }
+  ]
+}
